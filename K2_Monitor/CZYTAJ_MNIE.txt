@@ -1,0 +1,22 @@
+Kopia zapasowa z ESP do OneDrive - autor Adam Bryks 2026
+=========================================================
+
+1. Folder "Kopia_ESP" (te 2 pliki: kopia_esp.ps1 i Kopia_ESP_start.cmd)
+   wrzuc np. do:  OneDrive\Kopie ESP\Program\
+
+2. TEST: kliknij dwa razy "Kopia_ESP_start.cmd" i odczekaj ok. 1,5 minuty.
+   W folderze OneDrive\Kopie ESP\Einkaufsliste\ powinien pojawic sie plik
+   Einkaufsliste_RRRR-MM-DD.csv, a w OneDrive\Kopie ESP\log.txt linijka "OK".
+
+3. Autostart (TYLKO na jednym komputerze, np. laptopie):
+   Windows + R  ->  shell:startup  ->  Enter
+   Prawym na "Kopia_ESP_start.cmd" -> "Verknuepfung erstellen",
+   a skrot przeciagnij do otwartego folderu Autostart.
+
+Od teraz przy kazdym wlaczeniu laptopa kopia sama laduje sie w OneDrive.
+Trzymane jest 30 ostatnich kopii (jedna na dzien).
+
+K2 Monitor (od v4.9): kopia laduje sie do OneDrive\Kopie ESP\K2_Monitor\
+   K2_Monitor_RRRR-MM-DD.txt - historia wydrukow + ustawienia (szpule, koszty...).
+   Przywracanie: strona K2 Monitor -> Ustawienia -> Kopia zapasowa -> Przywroc.
+   Jesli w log.txt jest "BRAK K2_Monitor": w kopia_esp.ps1 w linijce $K2 wpisz IP z ekranu K2 Monitor.
